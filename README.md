@@ -1,7 +1,7 @@
 # URL Shortener
 
 A simple URL Shortener application that takes long URLs and generates short, easy-to-share links. This project is useful for creating clean, manageable links with optional tracking features.
-
+It will also give us time stamp of the user and place from which user entered the link and the original link of the  shortened link
 ## 🚀 Features
 - Convert long URLs into short, user-friendly links  
 - Redirect users to the original URL when visiting a short link  
