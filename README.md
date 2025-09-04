@@ -46,6 +46,9 @@ It will also give us time stamp of the user and place from which user entered th
 - **GET** `/:shortId` → Redirect to the original URL  
 - **GET** `/api/stats/:shortId` → Get stats for a shortened URL  
 
+## Demo
+<img width="1366" height="768" alt="Screenshot (120)" src="https://github.com/user-attachments/assets/2b57a545-37a5-4984-b465-12cf354e559a" />
+
 ## 🎯 Future Enhancements
 - Add user authentication  
 - Custom short link names  
